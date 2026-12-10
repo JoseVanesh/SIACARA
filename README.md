@@ -2,7 +2,9 @@
 
 Aplikasi web berbasis **Laravel** untuk mengelola acara/seminar di lingkungan sekolah, mulai dari publikasi acara, pendaftaran peserta, presensi kehadiran, hingga penerbitan dan verifikasi sertifikat.
 
-Dikembangkan untuk **SMAN 3 Tangerang Selatan**.
+## Developer
+
+- **Jose Vanesh Siagian** — Developer
 
 ## Deskripsi
 
